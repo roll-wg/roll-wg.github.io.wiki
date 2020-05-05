@@ -1,5 +1,7 @@
 Welcome to the roll-wg.github.io wiki! :-)
 
+This repository acts under the Note well - IETF Policies- https://www.ietf.org/about/note-well/ - Please be aware of that before participation.
+
 ## A template for IETF internet draft git repositories: 
 
 https://github.com/martinthomson/i-d-template
